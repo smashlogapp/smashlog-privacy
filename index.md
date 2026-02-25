@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date:** [Insert date]
+**Effective date:** 25.02.2026
 
 SmashLog (“the App”) is designed to help you track padel sessions, tournaments, and player performance. Your privacy is important to us.
 
@@ -63,5 +63,5 @@ No third-party analytics or advertising services are used.
 
 For questions:
 
-[Your Name or Company Name]  
-Email: your@email.com
+SmashLogApp
+Email: smashlogapp@proton.me
